@@ -24,5 +24,7 @@ REST API для управління завданнями, побудовани�
 1. Клонувати репозиторій
 2. Відкрити у Visual Studio
 3. Виконати команди в Package Manager Console:
-4. Запустити проєкт (F5)
-5. Відкрити `/swagger` для тестування API
+   Add-Migration InitialCreate
+   Update-Database
+5. Запустити проєкт (F5)
+6. Відкрити `/swagger` для тестування API
